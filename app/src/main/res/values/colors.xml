@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sexy Dark Palette -->
+    <color name="background_dark">#0F0F1E</color>
+    <color name="card_dark">#1A1A2E</color>
+    <color name="accent_neon">#E94560</color>
+    <color name="accent_blue">#00D2FF</color>
+    <color name="text_white">#E0E0E0</color>
+    <color name="text_dim">#9494A1</color>
+
+    <!-- BMI Status Colors -->
+    <color name="bmi_underweight">#00D2FF</color>
+    <color name="bmi_normal">#4CAF50</color>
+    <color name="bmi_overweight">#FFC107</color>
+    <color name="bmi_obese">#E94560</color>
+
+    <!-- Legacy / Compatibility -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="primary">#E94560</color>
+    <color name="surface">#0F0F1E</color>
+    <color name="text_primary">#E0E0E0</color>
+    <color name="text_secondary">#9494A1</color>
+</resources>

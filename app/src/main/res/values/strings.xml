@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+
+    <!-- Input screen -->
+    <string name="hint_name">Full Name</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_height">Height (cm)</string>
+    <string name="hint_weight">Weight (kg)</string>
+    <string name="btn_calculate">CALCULATE</string>
+    <string name="label_name">Name</string>
+    <string name="label_age">Age</string>
+    <string name="label_height">Height (cm)</string>
+    <string name="label_weight">Weight (kg)</string>
+
+    <!-- Validation messages -->
+    <string name="error_empty_name">Please enter your name</string>
+    <string name="error_empty_age">Please enter your age</string>
+    <string name="error_invalid_age">Age must be between 1 and 120</string>
+    <string name="error_empty_height">Please enter your height</string>
+    <string name="error_invalid_height">Height must be greater than 0</string>
+    <string name="error_empty_weight">Please enter your weight</string>
+    <string name="error_invalid_weight">Weight must be greater than 0</string>
+
+    <!-- Result screen -->
+    <string name="label_result_name">Name</string>
+    <string name="label_result_age">Age</string>
+    <string name="label_result_height">Height</string>
+    <string name="label_result_weight">Weight</string>
+    <string name="label_bmi_value">Your BMI</string>
+    <string name="label_category">Category</string>
+    <string name="btn_recalculate">RECALCULATE</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_years">years</string>
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="title_result">BMI Result</string>
+</resources>
